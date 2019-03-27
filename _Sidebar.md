@@ -3,5 +3,5 @@
 *UNDER CONSTRUCTION*
 
 * [Home](https://github.com/DekozmicMayhem/SpaceEngineers_KSK_ingameScripts/wiki)
-  * Getting Started
+  * [Getting Started with C# in Visual Studio](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-aspnet-core?view=vs-2017)
   * [C# Reference](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/)
