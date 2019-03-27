@@ -1,3 +1,3 @@
-** WIKI **
+**WIKI**
 * Welcome!
   * Getting Started
