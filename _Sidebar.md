@@ -7,3 +7,6 @@
 *General*
   * [Getting Started with C# in Visual Studio](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-aspnet-core?view=vs-2017)
   * [C# Reference](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/)
+
+*Space Engineers*
+ *[Space Engineers API]()
