@@ -1,2 +1,2 @@
 * Welcome!
-* * Getting Started
+  * Getting Started
